@@ -1,5 +1,9 @@
 # 🏠 AI Housing Inspection Assistant
 
+## 🎥 Demo Video path
+▶️ **Watch or download demo video directly from GitHub Releases:**  →→
+Click on the Demo Video under the Releases
+
 ### 🔗 Live Demo
 https://app.snowflake.com/ddgghnw/yf51160/#/streamlit-apps/HOUSING_INSPECTION_DB.INSPECTION.EZ80EAX8IZMTXXX6
 
