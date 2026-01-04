@@ -1,0 +1,124 @@
+room_id,property_id,room_type
+R0001,P001,Living Room
+R0002,P001,Kitchen
+R0003,P001,Garage
+R0004,P001,Kitchen
+R0005,P001,Store Room
+R0006,P002,Garage
+R0007,P002,Balcony
+R0008,P002,Bathroom
+R0009,P002,Bathroom
+R0010,P002,Terrace
+R0011,P002,Bedroom
+R0012,P003,Bathroom
+R0013,P003,Balcony
+R0014,P003,Kitchen
+R0015,P003,Terrace
+R0016,P003,Balcony
+R0017,P003,Bedroom
+R0018,P003,Terrace
+R0019,P003,Store Room
+R0020,P004,Bathroom
+R0021,P004,Garage
+R0022,P004,Bathroom
+R0023,P004,Bathroom
+R0024,P004,Store Room
+R0025,P004,Terrace
+R0026,P004,Bathroom
+R0027,P004,Terrace
+R0028,P005,Bedroom
+R0029,P005,Store Room
+R0030,P005,Living Room
+R0031,P005,Kitchen
+R0032,P005,Balcony
+R0033,P005,Bedroom
+R0034,P006,Bathroom
+R0035,P006,Balcony
+R0036,P006,Balcony
+R0037,P006,Garage
+R0038,P006,Store Room
+R0039,P006,Terrace
+R0040,P007,Bathroom
+R0041,P007,Terrace
+R0042,P007,Kitchen
+R0043,P007,Living Room
+R0044,P007,Kitchen
+R0045,P007,Kitchen
+R0046,P007,Store Room
+R0047,P007,Store Room
+R0048,P008,Bathroom
+R0049,P008,Balcony
+R0050,P008,Bathroom
+R0051,P008,Balcony
+R0052,P008,Bathroom
+R0053,P008,Balcony
+R0054,P008,Kitchen
+R0055,P008,Living Room
+R0056,P009,Bathroom
+R0057,P009,Bedroom
+R0058,P009,Balcony
+R0059,P009,Garage
+R0060,P009,Store Room
+R0061,P010,Bedroom
+R0062,P010,Bedroom
+R0063,P010,Garage
+R0064,P010,Kitchen
+R0065,P010,Bathroom
+R0066,P010,Living Room
+R0067,P010,Bathroom
+R0068,P011,Balcony
+R0069,P011,Terrace
+R0070,P011,Store Room
+R0071,P011,Bathroom
+R0072,P011,Balcony
+R0073,P011,Kitchen
+R0074,P012,Living Room
+R0075,P012,Terrace
+R0076,P012,Kitchen
+R0077,P012,Garage
+R0078,P012,Bathroom
+R0079,P012,Living Room
+R0080,P012,Balcony
+R0081,P013,Bedroom
+R0082,P013,Bathroom
+R0083,P013,Terrace
+R0084,P013,Balcony
+R0085,P013,Living Room
+R0086,P013,Bathroom
+R0087,P013,Balcony
+R0088,P014,Bathroom
+R0089,P014,Store Room
+R0090,P014,Bathroom
+R0091,P014,Terrace
+R0092,P014,Terrace
+R0093,P014,Bathroom
+R0094,P015,Kitchen
+R0095,P015,Kitchen
+R0096,P015,Bedroom
+R0097,P015,Bedroom
+R0098,P016,Store Room
+R0099,P016,Balcony
+R0100,P016,Terrace
+R0101,P016,Store Room
+R0102,P016,Bedroom
+R0103,P016,Garage
+R0104,P016,Bathroom
+R0105,P017,Bathroom
+R0106,P017,Garage
+R0107,P017,Bedroom
+R0108,P017,Bedroom
+R0109,P017,Kitchen
+R0110,P018,Bedroom
+R0111,P018,Balcony
+R0112,P018,Bathroom
+R0113,P018,Store Room
+R0114,P018,Bedroom
+R0115,P019,Garage
+R0116,P019,Garage
+R0117,P019,Kitchen
+R0118,P019,Living Room
+R0119,P019,Bathroom
+R0120,P020,Terrace
+R0121,P020,Store Room
+R0122,P020,Kitchen
+R0123,P020,Kitchen

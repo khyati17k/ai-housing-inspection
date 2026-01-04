@@ -1,0 +1,237 @@
+finding_id,room_id,finding_text,image_label
+F00001,R0001,Dampness detected on wall surface,damp
+F00002,R0001,Cracks visible on wall near ceiling,crack
+F00003,R0002,Water leakage observed near pipe joints,leak
+F00004,R0003,Floor tiles uneven and cracked,crack
+F00005,R0003,Dampness detected on wall surface,damp
+F00006,R0003,Water leakage observed near pipe joints,leak
+F00007,R0004,Floor tiles uneven and cracked,crack
+F00008,R0004,Dampness detected on wall surface,damp
+F00009,R0004,Paint peeling observed,paint_issue
+F00010,R0005,No visible defects detected,ok
+F00011,R0006,Exposed electrical wiring near switchboard,wiring
+F00012,R0006,Dampness detected on wall surface,damp
+F00013,R0006,Cracks visible on wall near ceiling,crack
+F00014,R0007,Exposed electrical wiring near switchboard,wiring
+F00015,R0007,Mold growth observed due to moisture,mold
+F00016,R0007,Dampness detected on wall surface,damp
+F00017,R0008,Exposed electrical wiring near switchboard,wiring
+F00018,R0008,No visible defects detected,ok
+F00019,R0009,Floor tiles uneven and cracked,crack
+F00020,R0010,No visible defects detected,ok
+F00021,R0010,No visible defects detected,ok
+F00022,R0011,Cracks visible on wall near ceiling,crack
+F00023,R0012,Paint peeling observed,paint_issue
+F00024,R0012,Paint peeling observed,paint_issue
+F00025,R0013,Floor tiles uneven and cracked,crack
+F00026,R0013,Cracks visible on wall near ceiling,crack
+F00027,R0013,Mold growth observed due to moisture,mold
+F00028,R0014,Floor tiles uneven and cracked,crack
+F00029,R0014,No visible defects detected,ok
+F00030,R0015,Floor tiles uneven and cracked,crack
+F00031,R0015,Floor tiles uneven and cracked,crack
+F00032,R0015,Exposed electrical wiring near switchboard,wiring
+F00033,R0016,Water leakage observed near pipe joints,leak
+F00034,R0016,Dampness detected on wall surface,damp
+F00035,R0016,No visible defects detected,ok
+F00036,R0017,Cracks visible on wall near ceiling,crack
+F00037,R0018,Cracks visible on wall near ceiling,crack
+F00038,R0018,Mold growth observed due to moisture,mold
+F00039,R0019,Mold growth observed due to moisture,mold
+F00040,R0019,Water leakage observed near pipe joints,leak
+F00041,R0019,Mold growth observed due to moisture,mold
+F00042,R0020,Water leakage observed near pipe joints,leak
+F00043,R0020,Paint peeling observed,paint_issue
+F00044,R0020,Cracks visible on wall near ceiling,crack
+F00045,R0021,Dampness detected on wall surface,damp
+F00046,R0022,Exposed electrical wiring near switchboard,wiring
+F00047,R0022,Cracks visible on wall near ceiling,crack
+F00048,R0023,Paint peeling observed,paint_issue
+F00049,R0024,Mold growth observed due to moisture,mold
+F00050,R0024,Dampness detected on wall surface,damp
+F00051,R0024,Dampness detected on wall surface,damp
+F00052,R0025,Paint peeling observed,paint_issue
+F00053,R0025,Exposed electrical wiring near switchboard,wiring
+F00054,R0026,Floor tiles uneven and cracked,crack
+F00055,R0027,Cracks visible on wall near ceiling,crack
+F00056,R0027,Cracks visible on wall near ceiling,crack
+F00057,R0027,No visible defects detected,ok
+F00058,R0028,Mold growth observed due to moisture,mold
+F00059,R0028,Floor tiles uneven and cracked,crack
+F00060,R0029,Cracks visible on wall near ceiling,crack
+F00061,R0029,Paint peeling observed,paint_issue
+F00062,R0030,Exposed electrical wiring near switchboard,wiring
+F00063,R0031,Exposed electrical wiring near switchboard,wiring
+F00064,R0031,Paint peeling observed,paint_issue
+F00065,R0031,Floor tiles uneven and cracked,crack
+F00066,R0032,Water leakage observed near pipe joints,leak
+F00067,R0032,Water leakage observed near pipe joints,leak
+F00068,R0033,Cracks visible on wall near ceiling,crack
+F00069,R0033,Floor tiles uneven and cracked,crack
+F00070,R0033,Cracks visible on wall near ceiling,crack
+F00071,R0034,Paint peeling observed,paint_issue
+F00072,R0035,Dampness detected on wall surface,damp
+F00073,R0036,Water leakage observed near pipe joints,leak
+F00074,R0037,Paint peeling observed,paint_issue
+F00075,R0038,No visible defects detected,ok
+F00076,R0038,Dampness detected on wall surface,damp
+F00077,R0038,Water leakage observed near pipe joints,leak
+F00078,R0039,Dampness detected on wall surface,damp
+F00079,R0039,Water leakage observed near pipe joints,leak
+F00080,R0040,Mold growth observed due to moisture,mold
+F00081,R0041,Paint peeling observed,paint_issue
+F00082,R0042,Paint peeling observed,paint_issue
+F00083,R0042,Mold growth observed due to moisture,mold
+F00084,R0043,Mold growth observed due to moisture,mold
+F00085,R0044,Dampness detected on wall surface,damp
+F00086,R0044,Exposed electrical wiring near switchboard,wiring
+F00087,R0045,Dampness detected on wall surface,damp
+F00088,R0045,No visible defects detected,ok
+F00089,R0046,Mold growth observed due to moisture,mold
+F00090,R0046,No visible defects detected,ok
+F00091,R0047,Floor tiles uneven and cracked,crack
+F00092,R0047,Exposed electrical wiring near switchboard,wiring
+F00093,R0048,Cracks visible on wall near ceiling,crack
+F00094,R0049,Floor tiles uneven and cracked,crack
+F00095,R0049,No visible defects detected,ok
+F00096,R0050,Cracks visible on wall near ceiling,crack
+F00097,R0050,No visible defects detected,ok
+F00098,R0050,No visible defects detected,ok
+F00099,R0051,Floor tiles uneven and cracked,crack
+F00100,R0051,Floor tiles uneven and cracked,crack
+F00101,R0052,Exposed electrical wiring near switchboard,wiring
+F00102,R0053,Dampness detected on wall surface,damp
+F00103,R0053,Dampness detected on wall surface,damp
+F00104,R0053,Dampness detected on wall surface,damp
+F00105,R0054,Paint peeling observed,paint_issue
+F00106,R0054,No visible defects detected,ok
+F00107,R0055,Dampness detected on wall surface,damp
+F00108,R0055,Paint peeling observed,paint_issue
+F00109,R0056,Water leakage observed near pipe joints,leak
+F00110,R0056,Paint peeling observed,paint_issue
+F00111,R0056,Mold growth observed due to moisture,mold
+F00112,R0057,Mold growth observed due to moisture,mold
+F00113,R0058,Mold growth observed due to moisture,mold
+F00114,R0058,Floor tiles uneven and cracked,crack
+F00115,R0059,Mold growth observed due to moisture,mold
+F00116,R0060,Cracks visible on wall near ceiling,crack
+F00117,R0060,Paint peeling observed,paint_issue
+F00118,R0061,Floor tiles uneven and cracked,crack
+F00119,R0061,Dampness detected on wall surface,damp
+F00120,R0062,Dampness detected on wall surface,damp
+F00121,R0062,No visible defects detected,ok
+F00122,R0063,Water leakage observed near pipe joints,leak
+F00123,R0063,Mold growth observed due to moisture,mold
+F00124,R0064,Cracks visible on wall near ceiling,crack
+F00125,R0064,Cracks visible on wall near ceiling,crack
+F00126,R0065,Exposed electrical wiring near switchboard,wiring
+F00127,R0065,Cracks visible on wall near ceiling,crack
+F00128,R0065,Cracks visible on wall near ceiling,crack
+F00129,R0066,Exposed electrical wiring near switchboard,wiring
+F00130,R0067,Dampness detected on wall surface,damp
+F00131,R0067,Floor tiles uneven and cracked,crack
+F00132,R0067,Floor tiles uneven and cracked,crack
+F00133,R0068,Dampness detected on wall surface,damp
+F00134,R0069,Water leakage observed near pipe joints,leak
+F00135,R0070,Floor tiles uneven and cracked,crack
+F00136,R0070,Dampness detected on wall surface,damp
+F00137,R0070,Mold growth observed due to moisture,mold
+F00138,R0071,Water leakage observed near pipe joints,leak
+F00139,R0072,Cracks visible on wall near ceiling,crack
+F00140,R0072,Dampness detected on wall surface,damp
+F00141,R0073,Floor tiles uneven and cracked,crack
+F00142,R0074,No visible defects detected,ok
+F00143,R0074,Mold growth observed due to moisture,mold
+F00144,R0074,Cracks visible on wall near ceiling,crack
+F00145,R0075,Paint peeling observed,paint_issue
+F00146,R0075,Cracks visible on wall near ceiling,crack
+F00147,R0075,No visible defects detected,ok
+F00148,R0076,Cracks visible on wall near ceiling,crack
+F00149,R0077,No visible defects detected,ok
+F00150,R0078,Floor tiles uneven and cracked,crack
+F00151,R0079,Water leakage observed near pipe joints,leak
+F00152,R0080,Floor tiles uneven and cracked,crack
+F00153,R0080,Cracks visible on wall near ceiling,crack
+F00154,R0080,Floor tiles uneven and cracked,crack
+F00155,R0081,Mold growth observed due to moisture,mold
+F00156,R0081,Mold growth observed due to moisture,mold
+F00157,R0081,Dampness detected on wall surface,damp
+F00158,R0082,Exposed electrical wiring near switchboard,wiring
+F00159,R0082,Floor tiles uneven and cracked,crack
+F00160,R0082,No visible defects detected,ok
+F00161,R0083,Water leakage observed near pipe joints,leak
+F00162,R0083,Mold growth observed due to moisture,mold
+F00163,R0083,Dampness detected on wall surface,damp
+F00164,R0084,Mold growth observed due to moisture,mold
+F00165,R0084,Mold growth observed due to moisture,mold
+F00166,R0084,Floor tiles uneven and cracked,crack
+F00167,R0085,Dampness detected on wall surface,damp
+F00168,R0086,Dampness detected on wall surface,damp
+F00169,R0087,Dampness detected on wall surface,damp
+F00170,R0087,Cracks visible on wall near ceiling,crack
+F00171,R0088,Mold growth observed due to moisture,mold
+F00172,R0088,Exposed electrical wiring near switchboard,wiring
+F00173,R0089,Dampness detected on wall surface,damp
+F00174,R0090,No visible defects detected,ok
+F00175,R0090,Water leakage observed near pipe joints,leak
+F00176,R0090,Exposed electrical wiring near switchboard,wiring
+F00177,R0091,Cracks visible on wall near ceiling,crack
+F00178,R0092,Dampness detected on wall surface,damp
+F00179,R0093,Paint peeling observed,paint_issue
+F00180,R0093,Paint peeling observed,paint_issue
+F00181,R0093,Paint peeling observed,paint_issue
+F00182,R0094,Dampness detected on wall surface,damp
+F00183,R0094,Floor tiles uneven and cracked,crack
+F00184,R0095,Dampness detected on wall surface,damp
+F00185,R0095,Cracks visible on wall near ceiling,crack
+F00186,R0095,Paint peeling observed,paint_issue
+F00187,R0096,Paint peeling observed,paint_issue
+F00188,R0097,Cracks visible on wall near ceiling,crack
+F00189,R0097,Exposed electrical wiring near switchboard,wiring
+F00190,R0097,Floor tiles uneven and cracked,crack
+F00191,R0098,Cracks visible on wall near ceiling,crack
+F00192,R0099,Cracks visible on wall near ceiling,crack
+F00193,R0099,Water leakage observed near pipe joints,leak
+F00194,R0100,Water leakage observed near pipe joints,leak
+F00195,R0101,No visible defects detected,ok
+F00196,R0101,Exposed electrical wiring near switchboard,wiring
+F00197,R0101,Cracks visible on wall near ceiling,crack
+F00198,R0102,Mold growth observed due to moisture,mold
+F00199,R0103,Cracks visible on wall near ceiling,crack
+F00200,R0104,Exposed electrical wiring near switchboard,wiring
+F00201,R0104,Cracks visible on wall near ceiling,crack
+F00202,R0105,Cracks visible on wall near ceiling,crack
+F00203,R0106,Dampness detected on wall surface,damp
+F00204,R0106,No visible defects detected,ok
+F00205,R0106,Paint peeling observed,paint_issue
+F00206,R0107,Floor tiles uneven and cracked,crack
+F00207,R0108,Mold growth observed due to moisture,mold
+F00208,R0108,Water leakage observed near pipe joints,leak
+F00209,R0108,Exposed electrical wiring near switchboard,wiring
+F00210,R0109,Dampness detected on wall surface,damp
+F00211,R0109,Dampness detected on wall surface,damp
+F00212,R0110,No visible defects detected,ok
+F00213,R0110,No visible defects detected,ok
+F00214,R0111,Water leakage observed near pipe joints,leak
+F00215,R0111,Water leakage observed near pipe joints,leak
+F00216,R0112,Cracks visible on wall near ceiling,crack
+F00217,R0112,Floor tiles uneven and cracked,crack
+F00218,R0113,No visible defects detected,ok
+F00219,R0114,Cracks visible on wall near ceiling,crack
+F00220,R0114,Water leakage observed near pipe joints,leak
+F00221,R0115,Mold growth observed due to moisture,mold
+F00222,R0115,No visible defects detected,ok
+F00223,R0115,Cracks visible on wall near ceiling,crack
+F00224,R0116,Mold growth observed due to moisture,mold
+F00225,R0117,Cracks visible on wall near ceiling,crack
+F00226,R0117,Cracks visible on wall near ceiling,crack
+F00227,R0117,Cracks visible on wall near ceiling,crack
+F00228,R0118,Water leakage observed near pipe joints,leak
+F00229,R0119,Paint peeling observed,paint_issue
+F00230,R0119,Floor tiles uneven and cracked,crack
+F00231,R0120,Cracks visible on wall near ceiling,crack
+F00232,R0120,Dampness detected on wall surface,damp
+F00233,R0121,Cracks visible on wall near ceiling,crack
+F00234,R0122,Water leakage observed near pipe joints,leak
+F00235,R0123,Exposed electrical wiring near switchboard,wiring
+F00236,R0123,No visible defects detected,ok

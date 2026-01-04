@@ -1,0 +1,49 @@
+create or replace TABLE HOUSING_INSPECTION_DB.INSPECTION.INSPECTION_FINDINGS (
+	FINDING_ID VARCHAR(16777216),
+	ROOM_ID VARCHAR(16777216),
+	FINDING_TEXT VARCHAR(16777216),
+	IMAGE_LABEL VARCHAR(16777216)
+);
+
+create or replace TABLE HOUSING_INSPECTION_DB.INSPECTION.PROPERTIES (
+	PROPERTY_ID VARCHAR(16777216),
+	ADDRESS VARCHAR(16777216),
+	CITY VARCHAR(16777216),
+	INSPECTION_DATE DATE,
+	PROPERTY_PURPOSE VARCHAR(16777216)
+);
+create or replace TABLE HOUSING_INSPECTION_DB.INSPECTION.PROPERTY_IMAGES (
+	PROPERTY_ID VARCHAR(16777216),
+	ROOM_TYPE VARCHAR(16777216),
+	IMAGE_URL VARCHAR(16777216),
+	IMAGE_CAPTION VARCHAR(16777216)
+);
+
+create or replace TABLE HOUSING_INSPECTION_DB.INSPECTION.ROOMS (
+	ROOM_ID VARCHAR(16777216),
+	PROPERTY_ID VARCHAR(16777216),
+	ROOM_TYPE VARCHAR(16777216)
+);
+
+INSERT INTO property_images VALUES
+-- Property P001
+('P001', 'Living Room',
+ 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2',
+ 'Living Room Overview'),
+
+('P001', 'Kitchen',
+ 'https://images.unsplash.com/photo-1556912172-45b7abe8b7e1',
+ 'Kitchen Area'),
+
+('P001', 'Bathroom',
+ 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a',
+ 'Bathroom Condition'),
+
+-- Property P002
+('P002', 'Bedroom',
+ 'https://images.unsplash.com/photo-1505691938895-1758d7feb511',
+ 'Bedroom Inspection'),
+
+('P002', 'Balcony',
+ 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c',
+ 'Balcony View');
