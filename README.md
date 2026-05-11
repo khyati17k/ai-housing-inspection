@@ -31,6 +31,10 @@ Improves housing safety and transparency by helping families, tenants, and regul
 2. AI SQL generates defect classifications and risk scores
 3. Streamlit app displays insights interactively
 4. Application is deployed natively using Snowflake Streamlit
+   
+##Screenshots
+<img width="1047" height="429" alt="Screenshot1" src="https://github.com/user-attachments/assets/6100509d-fef3-4663-818d-e8837ec421a1" />
+
 
 ## Future Enhancements
 - Image-based defect detection
